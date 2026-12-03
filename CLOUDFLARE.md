@@ -30,6 +30,9 @@ ulangkaji (by hand). In the dashboard: Email Routing on sahmura.my, CNAME `jejak
 `admin-hub/workers/wrangler.toml` stays valid — a separate Access app would get its own AUD and the API would
 refuse it), and a wildcard 301 redirect rule on the sahmura.win zone: `https://*sahmura.win/*` →
 `https://${1}sahmura.my/${2}`, query string kept.
+HTTPS: **Always Use HTTPS** is on for the sahmura.my zone. The sahmura.win zone has a second 301 rule,
+`http://*sahmura.win/*` → `https://${1}sahmura.my/${2}`, so plain-http .win links reach .my in one hop.
+New redirect rules can take a minute or two to apply at every edge: re-test before assuming a rule is wrong.
 
 - Root landing page: `sahmura.win/` folder (static, Worker `sahmura-landing`, `sahmura.my` + `www`, plus the .win pair).
 
