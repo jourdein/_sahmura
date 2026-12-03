@@ -1,0 +1,14 @@
+# Workspace repo: tracks only the shared files listed below. Every app folder has its own git repo,
+# and my-temp/ is private, so everything else is ignored by default. To track another top-level file
+# or folder, add a "!" line for it.
+/*
+
+!/.gitignore
+!/CLAUDE.md
+!/CLOUDFLARE.md
+!/sahmura.win/
+
+# Never track these, even inside allowed folders
+.DS_Store
+.wrangler/
+node_modules/

@@ -1,0 +1,292 @@
+<!doctype html>
+<html lang="ms">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Sahmura — Aplikasi pembelajaran untuk keluarga dan sekolah</title>
+    <meta name="description" content="Sahmura membina aplikasi web kecil untuk belajar membaca, tajwid dan mengaji, untuk ibu bapa, murid dan guru di Malaysia." />
+    <meta name="theme-color" content="#172033" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Sahmura" />
+    <meta property="og:description" content="Aplikasi web kecil untuk belajar membaca, tajwid dan mengaji, untuk keluarga dan sekolah di Malaysia." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+    <style>
+      :root {
+        --paper: #f4f7fc;
+        --surface: #ffffff;
+        --ink: #172033;
+        --ink-soft: #4a5468;
+        --line: #d9e1ee;
+        --blue: #2563eb;
+        --sky: #38bdf8;
+        --navy: #111a2c;
+        --baca: #6b4dff;
+        --qalqalah: #0e8a5f;
+        --jejak: #b45309;
+        --font: 'Lexend', system-ui, -apple-system, 'Segoe UI', sans-serif;
+      }
+      * { box-sizing: border-box; }
+      html { -webkit-text-size-adjust: 100%; }
+      body {
+        margin: 0;
+        font-family: var(--font);
+        font-weight: 300;
+        font-size: 17px;
+        line-height: 1.6;
+        color: var(--ink);
+        background: var(--paper);
+      }
+      a { color: inherit; }
+      a:focus-visible { outline: 3px solid var(--blue); outline-offset: 3px; border-radius: 6px; }
+      .wrap { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
+
+      /* Header */
+      .top { padding: 22px 0; }
+      .top .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+      .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; font-weight: 600; font-size: 19px; letter-spacing: -0.01em; }
+      .brand img { width: 34px; height: 34px; }
+      .top nav { display: flex; gap: 22px; font-size: 15px; font-weight: 400; }
+      .top nav a { text-decoration: none; color: var(--ink-soft); }
+      .top nav a:hover { color: var(--ink); }
+
+      /* Hero */
+      .hero { padding: 48px 0 88px; }
+      .hero .wrap { display: grid; grid-template-columns: 1.25fr 1fr; gap: 48px; align-items: center; }
+      .hero h1 {
+        font-weight: 600;
+        font-size: clamp(36px, 6vw, 64px);
+        line-height: 1.05;
+        letter-spacing: -0.035em;
+        margin: 0 0 24px;
+        max-width: 13ch;
+      }
+      .hero p { font-size: 19px; color: var(--ink-soft); max-width: 34em; margin: 0 0 32px; }
+      .btn {
+        display: inline-block;
+        background: var(--ink);
+        color: #fff;
+        text-decoration: none;
+        font-weight: 500;
+        padding: 14px 26px;
+        border-radius: 999px;
+      }
+      .btn:hover { background: var(--blue); }
+      .mark { width: 100%; max-width: 380px; justify-self: center; }
+      .mark svg { width: 100%; height: auto; display: block; }
+      .mark .stroke { stroke-dasharray: 1; stroke-dashoffset: 1; animation: draw 1.4s cubic-bezier(.6,0,.2,1) forwards; }
+      .mark .stroke-s { animation-delay: .55s; animation-duration: 1.2s; }
+      @keyframes draw { to { stroke-dashoffset: 0; } }
+      @media (prefers-reduced-motion: reduce) {
+        .mark .stroke { animation: none; stroke-dashoffset: 0; }
+      }
+
+      /* Apps */
+      .apps { background: var(--surface); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); padding: 80px 0; }
+      .apps h2, .about h2 {
+        font-weight: 600;
+        font-size: clamp(26px, 3.6vw, 36px);
+        letter-spacing: -0.02em;
+        line-height: 1.15;
+        margin: 0 0 12px;
+      }
+      .apps .intro { color: var(--ink-soft); margin: 0 0 48px; max-width: 36em; }
+      .app {
+        display: grid;
+        grid-template-columns: 220px 1fr auto;
+        gap: 32px;
+        align-items: start;
+        padding: 32px 0 32px 24px;
+        border-top: 1px solid var(--line);
+        position: relative;
+      }
+      .app::before {
+        content: '';
+        position: absolute;
+        left: 0; top: 32px; bottom: 32px;
+        width: 5px;
+        border-radius: 5px;
+        background: var(--tint);
+      }
+      .app:last-child { border-bottom: 1px solid var(--line); }
+      .app h3 { margin: 0 0 6px; font-weight: 600; font-size: 21px; line-height: 1.25; letter-spacing: -0.01em; }
+      .app .for { margin: 0; font-size: 15px; color: var(--tint); font-weight: 500; }
+      .app .what { margin: 0; color: var(--ink-soft); max-width: 34em; }
+      .app .go {
+        white-space: nowrap;
+        font-weight: 500;
+        font-size: 15px;
+        color: var(--tint);
+        text-decoration: none;
+        border: 1.5px solid currentColor;
+        padding: 9px 18px;
+        border-radius: 999px;
+        align-self: center;
+      }
+      .app .go:hover { background: var(--tint); color: #fff; border-color: var(--tint); }
+      .app--baca { --tint: var(--baca); }
+      .app--qalqalah { --tint: var(--qalqalah); }
+      .app--jejak { --tint: var(--jejak); }
+
+      /* About */
+      .about { padding: 88px 0; }
+      .about .wrap { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; }
+      .about p { color: var(--ink-soft); margin: 0 0 16px; max-width: 32em; }
+      .contact { background: var(--navy); color: #e6ecf7; border-radius: 28px; padding: 36px; align-self: start; }
+      .contact h2 { color: #fff; }
+      .contact p { color: #b7c2d6; }
+      .contact a.mail { color: var(--sky); font-weight: 500; font-size: 20px; text-decoration: none; word-break: break-all; }
+      .contact a.mail:hover { text-decoration: underline; }
+      .contact a.mail:focus-visible { outline-color: var(--sky); }
+      .contact .account { margin-top: 24px; padding-top: 20px; border-top: 1px solid #2b3650; font-size: 15px; }
+      .contact .account a { color: #fff; }
+
+      /* Footer */
+      footer { padding: 28px 0 40px; font-size: 14px; color: var(--ink-soft); border-top: 1px solid var(--line); }
+      footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; }
+      footer p { margin: 0; }
+
+      @media (max-width: 860px) {
+        .hero { padding: 24px 0 64px; }
+        .hero .wrap { grid-template-columns: 1fr; gap: 40px; }
+        .mark { order: -1; max-width: 112px; justify-self: start; }
+        .app { grid-template-columns: 1fr; gap: 12px; padding-left: 20px; }
+        .app .go { justify-self: start; margin-top: 8px; }
+        .about .wrap { grid-template-columns: 1fr; gap: 40px; }
+      }
+      @media (max-width: 520px) {
+        .wrap { padding: 0 16px; }
+        .top nav { gap: 16px; font-size: 14px; }
+        .top nav .hide-sm { display: none; }
+        .apps, .about { padding: 64px 0; }
+        .contact { padding: 28px 22px; }
+      }
+    </style>
+  </head>
+  <body>
+    <header class="top">
+      <div class="wrap">
+        <a class="brand" href="/" aria-label="Sahmura, laman utama">
+          <img src="/favicon.svg" alt="" width="34" height="34" />
+          Sahmura
+        </a>
+        <nav aria-label="Utama">
+          <a href="#aplikasi">Aplikasi</a>
+          <a class="hide-sm" href="#tentang">Tentang</a>
+          <a href="#hubungi">Hubungi</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="wrap">
+          <div>
+            <h1>Aplikasi kecil untuk belajar di rumah dan di kelas.</h1>
+            <p>
+              Sahmura membina aplikasi web untuk anak-anak belajar membaca, murid berlatih tajwid, dan
+              sesiapa sahaja menjejak bacaan al-Quran harian. Buka terus di pelayar telefon, tanpa perlu
+              memuat turun dari kedai aplikasi.
+            </p>
+            <a class="btn" href="#aplikasi">Lihat aplikasi kami</a>
+          </div>
+          <div class="mark" aria-hidden="true">
+            <svg viewBox="0 0 1320 1320">
+              <defs>
+                <linearGradient id="hero-bg" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0" stop-color="#111a2c" />
+                  <stop offset="1" stop-color="#1c2538" />
+                </linearGradient>
+                <linearGradient id="hero-d" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0" stop-color="#38bdf8" />
+                  <stop offset="1" stop-color="#2563eb" />
+                </linearGradient>
+              </defs>
+              <rect width="1320" height="1320" rx="290" fill="url(#hero-bg)" />
+              <path class="stroke" pathLength="1" d="M428 296H690C905 296 1056 452 1056 660S905 1022 690 1022H428" fill="none" stroke="url(#hero-d)" stroke-width="118" stroke-linecap="round" stroke-linejoin="round" />
+              <path class="stroke stroke-s" pathLength="1" d="M760 475H540C478 475 428 518 428 570C428 626 482 650 560 664L680 685C760 700 805 734 805 780C805 830 762 857 676 857H428" fill="none" stroke="#fff" stroke-width="106" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </div>
+        </div>
+      </section>
+
+      <section class="apps" id="aplikasi" aria-labelledby="aplikasi-title">
+        <div class="wrap">
+          <h2 id="aplikasi-title">Aplikasi kami</h2>
+          <p class="intro">Setiap aplikasi menumpukan satu kemahiran, dalam Bahasa Melayu, dan berfungsi di telefon, tablet atau komputer.</p>
+
+          <article class="app app--baca">
+            <div>
+              <h3>Misi Baca Lancar Kids</h3>
+              <p class="for">Kanak-kanak 4 hingga 7 tahun</p>
+            </div>
+            <p class="what">
+              Permainan pengembaraan untuk belajar mengenal huruf, mengeja dan membaca dalam Bahasa Melayu.
+              Enam dunia dengan lebih 415 aktiviti yang menyesuaikan tahap anak. Cuba demo percuma dahulu.
+            </p>
+            <a class="go" href="https://baca.sahmura.my">Buka Baca</a>
+          </article>
+
+          <article class="app app--qalqalah">
+            <div>
+              <h3>Qalqalah</h3>
+              <p class="for">Murid sekolah menengah dan guru</p>
+            </div>
+            <p class="what">
+              Permainan tajwid empat tahap untuk mengenal dan menyebut huruf qalqalah. Guru membuka kelas
+              dengan PIN, murid bermain, dan markah terkumpul dalam papan skor kelas.
+            </p>
+            <a class="go" href="https://qalqalah.sahmura.my">Buka Qalqalah</a>
+          </article>
+
+          <article class="app app--jejak">
+            <div>
+              <h3>Jejak Quran</h3>
+              <p class="for">Sesiapa yang mengaji setiap hari</p>
+            </div>
+            <p class="what">
+              Jejak bacaan al-Quran mengikut juz, empat muka surat selepas setiap solat. Tanda di mana anda
+              berhenti, sambung juz yang tertinggal, dan ia tetap berfungsi tanpa internet.
+            </p>
+            <a class="go" href="https://jejak-quran.sahmura.my">Buka Jejak Quran</a>
+          </article>
+        </div>
+      </section>
+
+      <section class="about" id="tentang" aria-labelledby="tentang-title">
+        <div class="wrap">
+          <div>
+            <h2 id="tentang-title">Tentang Sahmura</h2>
+            <p>
+              Sahmura ialah studio kecil di Malaysia. Setiap aplikasi bermula daripada keperluan sebenar
+              di rumah atau di sekolah, kemudian dibuka kepada orang ramai.
+            </p>
+            <p>
+              Satu akaun Sahmura ID digunakan untuk semua aplikasi berbayar, jadi anda hanya perlu log masuk
+              sekali untuk mengurus pembelian.
+            </p>
+          </div>
+          <div class="contact" id="hubungi">
+            <h2>Hubungi kami</h2>
+            <p>Soalan, cadangan atau masalah dengan pembelian? Hantar e-mel dan kami akan membalas secepat mungkin.</p>
+            <a class="mail" href="mailto:support@sahmura.my">support@sahmura.my</a>
+            <p class="account">
+              Sudah membeli? Urus akaun dan pembelian anda di
+              <a href="https://id.sahmura.my">Sahmura ID</a>.
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="wrap">
+        <p>© <span id="year">2026</span> Sahmura (pendaftaran SSM dalam proses), Malaysia</p>
+        <p><a href="mailto:support@sahmura.my">support@sahmura.my</a></p>
+      </div>
+    </footer>
+    <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+  </body>
+</html>

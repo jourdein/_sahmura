@@ -1,0 +1,18 @@
+# Cloudflare frontend (Workers Static Assets) for the root domain sahmura.win.
+# Plain static site: no build step, no API Worker.
+# Deploy with: /opt/homebrew/bin/wrangler deploy --config wrangler.toml
+name = "sahmura-landing"
+compatibility_date = "2026-12-02"
+
+# `routes` must stay above the [assets] header (see ../CLOUDFLARE.md).
+# sahmura.my is the primary domain (2026-12-03). The .win hosts stay attached so their DNS records
+# exist for the zone-level redirect rule that sends every *.sahmura.win request to *.sahmura.my.
+routes = [
+  { pattern = "sahmura.my", custom_domain = true },
+  { pattern = "www.sahmura.my", custom_domain = true },
+  { pattern = "sahmura.win", custom_domain = true },
+  { pattern = "www.sahmura.win", custom_domain = true },
+]
+
+[assets]
+directory = "public"
