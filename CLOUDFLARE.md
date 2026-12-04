@@ -50,6 +50,9 @@ Slugs assigned so far:
 - `qalqalah` — Qalqalah tajwid game for Malaysian secondary students (teacher classes + PIN, scores in D1).
 - `ulangkaji` — Ulangkaji, Matematik revision (latih tubi + timed papers) for the family's kids, Tahun 4 and
   Tingkatan 2. Uses the single-Worker variant below. D1 database `ulangkaji`.
+- `hadis` — Hadis Keluarga, family 40 Hadith reading tracker (join link + device cookie, no login). Single
+  Worker, custom domains `hadis.sahmura.my` + `hadis.sahmura.win`. D1 database `hadis`. Live since v1.0.0
+  (2026-12-04).
 
 Planned, not yet built:
 - A fasting-tracking app (slug TBD).
