@@ -7,6 +7,7 @@
 !/CLAUDE.md
 !/CLOUDFLARE.md
 !/sahmura.win/
+!/docs/
 # Shared dev-server configs for the preview tools (local-only values, no real secrets)
 !/.claude/
 /.claude/*
