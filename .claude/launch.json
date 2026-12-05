@@ -1,0 +1,113 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "qalqalah-api",
+      "runtimeExecutable": "bash",
+      "runtimeArgs": [
+        "-c",
+        "cd qalqalah.sahmura.win && exec /opt/homebrew/bin/wrangler dev --config workers/wrangler.toml --port 8787"
+      ],
+      "port": 8787
+    },
+    {
+      "name": "qalqalah-web-lan",
+      "runtimeExecutable": "bash",
+      "runtimeArgs": [
+        "-c",
+        "cd qalqalah.sahmura.win && exec bunx vite --host --port 5173 --strictPort"
+      ],
+      "port": 5173
+    },
+    {
+      "name": "baca-sales-static",
+      "runtimeExecutable": "bash",
+      "runtimeArgs": [
+        "-c",
+        "cd baca.sahmura.win/sales && exec python3 -m http.server 4321 --bind 127.0.0.1"
+      ],
+      "port": 4321
+    },
+    {
+      "name": "jourdein-site",
+      "runtimeExecutable": "bash",
+      "runtimeArgs": [
+        "-c",
+        "cd ../_jourdein/site && exec python3 -m http.server 8765 --bind 127.0.0.1"
+      ],
+      "port": 8765
+    },
+    {
+      "name": "sahmura-landing",
+      "runtimeExecutable": "bash",
+      "runtimeArgs": [
+        "-c",
+        "cd sahmura.win/public && exec python3 -m http.server 4322 --bind 127.0.0.1"
+      ],
+      "port": 4322
+    },
+    {
+      "name": "id-hub-api",
+      "runtimeExecutable": "bash",
+      "runtimeArgs": [
+        "-c",
+        "cd id-hub && exec /opt/homebrew/bin/wrangler dev --config workers/wrangler.toml --port 8788 --var PAYMENT_PROVIDER:mock"
+      ],
+      "port": 8788
+    },
+    {
+      "name": "id-hub-web",
+      "runtimeExecutable": "bash",
+      "runtimeArgs": [
+        "-c",
+        "cd id-hub && exec bunx vite --port 5174 --strictPort"
+      ],
+      "port": 5174
+    },
+    {
+      "name": "id-hub-api-toyyibpay",
+      "runtimeExecutable": "bash",
+      "runtimeArgs": [
+        "-c",
+        "cd id-hub && PATH=/opt/homebrew/opt/node@23/bin:$PATH exec npx wrangler dev --config workers/wrangler.toml --port 8788 --var PAYMENT_PROVIDER:toyyibpay --var TOYYIBPAY_ENV:sandbox --var PUBLIC_BASE_URL:http://localhost:5174"
+      ],
+      "port": 8788
+    },
+    {
+      "name": "ulangkaji-dev",
+      "runtimeExecutable": "bash",
+      "runtimeArgs": [
+        "-c",
+        "cd ulangkaji && PATH=/opt/homebrew/opt/node/bin:$PATH exec bunx vite --port 5175 --strictPort"
+      ],
+      "port": 5175
+    },
+    {
+      "name": "hadis-dev",
+      "runtimeExecutable": "bash",
+      "runtimeArgs": [
+        "-c",
+        "cd hadis && PATH=/opt/homebrew/opt/node/bin:$PATH exec bunx vite --port 5188 --strictPort"
+      ],
+      "port": 5188
+    },
+    {
+      "name": "baca-api-local",
+      "runtimeExecutable": "bash",
+      "runtimeArgs": [
+        "-c",
+        "cd baca.sahmura.win && PATH=/opt/homebrew/opt/node@23/bin:$PATH exec npx wrangler dev --config workers/wrangler.toml --port 8787 --var SSO_SECRET:local-sso-test"
+      ],
+      "port": 8787
+    },
+    {
+      "name": "baca-web",
+      "runtimeExecutable": "bash",
+      "runtimeArgs": [
+        "-c",
+        "cd baca.sahmura.win && PATH=/opt/homebrew/opt/node@23/bin:$PATH exec bunx vite --port 5173 --strictPort"
+      ],
+      "port": 5173
+    }
+  ]
+}

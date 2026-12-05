@@ -7,6 +7,10 @@
 !/CLAUDE.md
 !/CLOUDFLARE.md
 !/sahmura.win/
+# Shared dev-server configs for the preview tools (local-only values, no real secrets)
+!/.claude/
+/.claude/*
+!/.claude/launch.json
 
 # Never track these, even inside allowed folders
 .DS_Store
