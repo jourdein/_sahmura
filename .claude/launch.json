@@ -108,6 +108,24 @@
         "cd baca.sahmura.win && PATH=/opt/homebrew/opt/node@23/bin:$PATH exec bunx vite --port 5173 --strictPort"
       ],
       "port": 5173
+    },
+    {
+      "name": "baca-dist-static",
+      "runtimeExecutable": "bash",
+      "runtimeArgs": [
+        "-c",
+        "cd baca.sahmura.win/dist && exec python3 -m http.server 4330 --bind 127.0.0.1"
+      ],
+      "port": 4330
+    },
+    {
+      "name": "id-hub-web-turnstile-tick",
+      "runtimeExecutable": "bash",
+      "runtimeArgs": [
+        "-c",
+        "cd id-hub && VITE_TURNSTILE_SITE_KEY=3x00000000000000000000FF exec bunx vite --port 5174 --strictPort"
+      ],
+      "port": 5174
     }
   ]
 }
