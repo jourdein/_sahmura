@@ -1,5 +1,15 @@
 # Workspace instructions
 
+## Where to look (read only what the task needs)
+
+- `docs/STATUS.md`: one line per app (live version, top open item). Then the app's own `STATUS.md`.
+- `docs/ARCHITECTURE.md`: how the apps fit together (hub, SSO, payments, data, risks). `CLOUDFLARE.md`: account and deploy conventions.
+- Per app: `CLAUDE.md` (auto-loaded), `STATUS.md` (current state), `CHANGELOG.md` (shipped). Files marked
+  "Historical document" (AGENT.md, dated design docs and build plans) are past context: open them only when asked or
+  when a past decision matters. Older STATUS notes are in git history.
+- Keep STATUS files short: sections Live now / Open (numbered) / Notes. Overwrite stale lines; shipped work goes to
+  CHANGELOG.md; no dated session diaries. Update the app's row in `docs/STATUS.md` too.
+
 ## Never read `my-temp/`
 
 `my-temp/` is a private scratch folder. Do not read, list, search, open, or summarize anything inside it.

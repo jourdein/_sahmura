@@ -1,14 +1,27 @@
-# STATUS — workspace
+# STATUS — workspace index
 
-## Session 2026-12-07/08 (cross-app)
+Updated 2026-12-18. One line per app: live version and the top open item. Details live in each app's own
+`STATUS.md`; open only the one for the app being worked on. Keep this file an index, never a copy of app details.
 
-Draft GitHub Releases waiting to be **published** (publishing deploys; drafts don't):
-id-hub v0.7.0 (sidebar dashboard), admin-hub v0.2.3 (favicon), qalqalah v1.0.2 (favicon),
-hadis v1.1.0 (install + update banners, avatar fade), ulangkaji v0.3.0 (install banner, hourly update check).
-Details in each app's `STATUS.md`.
+| App | Live | Top open item |
+|---|---|---|
+| baca.sahmura.win | v2.4.0 | Confirm v2.4.0 access refresh live; then Meta round 2 |
+| id-hub | v0.9.0 | Check pending ToyyibPay bills; Meta Conversions API next |
+| admin-hub | v0.2.2 | Publish v0.2.3 draft |
+| hadis | v1.0.0 | Publish v1.1.0 draft |
+| ulangkaji | v0.2.0 | Publish v0.3.0 draft |
+| qalqalah.sahmura.win | v1.0.1 | Publish v1.0.2 draft |
+| audio-tts, kehadiran, quran-recitation-tracker, sahmura.win | — | no STATUS.md yet |
 
-- **baca PWA finding**: baca's service worker is install-only (no caching), so an installed baca needs internet;
-  offline it shows the browser's offline page. Real offline play would need app-shell caching plus queued progress
-  writes. No install banner was added to baca.
-- **Install banner** lives as a copied component in hadis and ulangkaji (`src/components/InstallBanner.tsx`);
-  keep them in step if one changes.
+## Cross-app
+
+- **Unpublished drafts**: admin-hub v0.2.3, hadis v1.1.0, ulangkaji v0.3.0, qalqalah v1.0.2 (publishing deploys).
+- **Workspace repo has no remote**: the sahmura.win landing footer (registered business name) is committed here
+  only; whether the live landing page shows it depends on how sahmura.win is deployed (not checked).
+- **Install banner** is a copied component in hadis and ulangkaji; keep them in step. baca has none.
+
+## Format for every STATUS.md
+
+Sections: **Live now** (version, what's true in production), **Open** (numbered, next first), **Notes / Gotchas**
+(durable facts a new session needs). On session end, overwrite stale lines and remove finished items: shipped work
+goes to CHANGELOG.md; older notes stay in git history. Aim for under ~80 lines.
