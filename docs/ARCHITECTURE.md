@@ -58,7 +58,7 @@ The owner/developer, future contributors, and coding agents working in any app f
 | Small budget | Workers free/paid tier, D1 (SQLite), static assets. No managed Postgres or queues. |
 | Malaysian market, MYR payments | ToyyibPay (FPX) as the payment gateway. |
 | Children are users | Privacy by default, minimal personal data, parent gates, no ads or pixels inside games. |
-| Business registration (SSM) pending | Seller is shown as "Sahmura" with a business address on legal pages. |
+| Registered business: SAHMURA DIGITAL HUB (KT0627138-D), sole proprietorship, SSM approved (ezBiz ref EB-A2026121401639, noted 2026-12-18) | Seller is shown with that name, registration number and business address on legal pages and the landing footer. |
 
 ### 2.3 Context diagram
 
