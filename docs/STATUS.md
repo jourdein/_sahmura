@@ -8,14 +8,14 @@ Updated 2026-12-18. One line per app: live version and the top open item. Detail
 | baca.sahmura.win | v2.4.0 | Release v2.5.0 (whats-new bell, on main); confirm v2.4.0 access refresh |
 | id-hub | v0.9.0 | Check pending ToyyibPay bills; Meta Conversions API next |
 | admin-hub | v0.2.2 | Publish v0.2.3 draft |
-| hadis | v1.0.0 | Publish v1.1.0 draft; public reader on main (unreleased), needs licence check before release |
+| hadis | v1.1.0 | Check install banner on a real phone; public reader on main (unreleased), needs licence check before release |
 | ulangkaji | v0.2.0 | Publish v0.3.0 draft |
 | qalqalah.sahmura.win | v1.0.1 | Publish v1.0.2 draft |
 | audio-tts, kehadiran, quran-recitation-tracker, sahmura.win | — | no STATUS.md yet |
 
 ## Cross-app
 
-- **Unpublished drafts**: admin-hub v0.2.3, hadis v1.1.0, ulangkaji v0.3.0, qalqalah v1.0.2 (publishing deploys).
+- **Unpublished drafts**: admin-hub v0.2.3, ulangkaji v0.3.0, qalqalah v1.0.2 (publishing deploys).
 - **Workspace repo has no remote**: the sahmura.win landing footer (registered business name) is committed here
   only; whether the live landing page shows it depends on how sahmura.win is deployed (not checked).
 - **Install banner** is a copied component in hadis and ulangkaji; keep them in step. baca has none.
