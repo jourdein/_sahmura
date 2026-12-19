@@ -8,7 +8,7 @@ Updated 2026-12-18. One line per app: live version and the top open item. Detail
 | baca.sahmura.win | v2.4.0 | Confirm v2.4.0 access refresh live; then Meta round 2 |
 | id-hub | v0.9.0 | Check pending ToyyibPay bills; Meta Conversions API next |
 | admin-hub | v0.2.2 | Publish v0.2.3 draft |
-| hadis | v1.0.0 | Publish v1.1.0 draft; public reader on branch, needs licence check before release |
+| hadis | v1.0.0 | Publish v1.1.0 draft; public reader on main (unreleased), needs licence check before release |
 | ulangkaji | v0.2.0 | Publish v0.3.0 draft |
 | qalqalah.sahmura.win | v1.0.1 | Publish v1.0.2 draft |
 | audio-tts, kehadiran, quran-recitation-tracker, sahmura.win | — | no STATUS.md yet |
