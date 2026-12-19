@@ -15,6 +15,8 @@ Updated 2026-12-18. One line per app: live version and the top open item. Detail
 
 ## Cross-app
 
+- **Use sahmura.my, not sahmura.win (owner, 2026-12-19, later)**: move remaining `.win` references (folder names such as
+  `baca.sahmura.win/`, docs, copy) to `.my`. Not started; scope to agree first. Keep the `.win` redirect routes (`CLOUDFLARE.md`).
 - **Unpublished drafts**: admin-hub v0.2.3, ulangkaji v0.3.0, qalqalah v1.0.2 (publishing deploys).
 - **Workspace repo** is on GitHub as `jourdein/_sahmura` (private; tracks only the shared files in `.gitignore`).
   Whether the live sahmura.win landing page shows the registered business name in its footer depends on how
