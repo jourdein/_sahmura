@@ -16,8 +16,9 @@ Updated 2026-12-18. One line per app: live version and the top open item. Detail
 ## Cross-app
 
 - **Unpublished drafts**: admin-hub v0.2.3, ulangkaji v0.3.0, qalqalah v1.0.2 (publishing deploys).
-- **Workspace repo has no remote**: the sahmura.win landing footer (registered business name) is committed here
-  only; whether the live landing page shows it depends on how sahmura.win is deployed (not checked).
+- **Workspace repo** is on GitHub as `jourdein/_sahmura` (private; tracks only the shared files in `.gitignore`).
+  Whether the live sahmura.win landing page shows the registered business name in its footer depends on how
+  sahmura.win is deployed (not checked).
 - **Install banner** is a copied component in hadis and ulangkaji; keep them in step. baca has none.
 
 ## Format for every STATUS.md
