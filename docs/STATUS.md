@@ -5,7 +5,7 @@ Updated 2026-12-23. One line per app: live version and the top open item. Detail
 
 | App | Live | Top open item |
 |---|---|---|
-| baca.sahmura.win | v2.5.1 | v2.5.2 (demo playable upright on phones) on `main`, not released; confirm v2.4.0 access refresh live; fix checkout losses before Meta round 3 |
+| baca.sahmura.win | v2.6.1 | Play the upright demo on a real phone from a Facebook link; confirm v2.4.0 access refresh live; fix checkout losses before Meta round 3 |
 | id-hub | v0.10.0 | Read checkout steps in Meta round 3; Meta Conversions API next |
 | admin-hub | v0.2.3 | None |
 | hadis | v1.2.0 | Ustaz's review of drafts 2, 14, 18 (reader is public); check install banner on a real phone |
