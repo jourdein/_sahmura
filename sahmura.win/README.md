@@ -7,3 +7,5 @@ Plain static HTML in `public/` (no build step). Account conventions: `../CLOUDFL
 - Deploy: `/opt/homebrew/bin/wrangler deploy --config wrangler.toml` — creates the `sahmura-landing` Worker
   and its custom domains: `sahmura.my` + `www.sahmura.my` (primary) and the `.win` pair (redirects to .my).
 - When a new app goes public, add an `<article class="app">` block in `public/index.html` with its own `--tint`.
+- Apps that are live but locked to one family (hadis, ulangkaji) show `<p class="soon">Belum dibuka</p>` instead of the
+  `.go` link. Swap it for the link, and drop "Kini digunakan secara tertutup", when the app opens to the public.

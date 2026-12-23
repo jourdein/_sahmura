@@ -26,6 +26,8 @@
         --baca: #6b4dff;
         --qalqalah: #0e8a5f;
         --jejak: #b45309;
+        --hadis: #0f6e84;
+        --ulangkaji: #be185d;
         --font: 'Lexend', system-ui, -apple-system, 'Segoe UI', sans-serif;
       }
       * { box-sizing: border-box; }
@@ -129,6 +131,10 @@
       .app--baca { --tint: var(--baca); }
       .app--qalqalah { --tint: var(--qalqalah); }
       .app--jejak { --tint: var(--jejak); }
+      .app--hadis { --tint: var(--hadis); }
+      .app--ulangkaji { --tint: var(--ulangkaji); }
+      /* Live, but locked to one family: a label, not a link */
+      .app .soon { margin: 0; white-space: nowrap; font-size: 15px; font-weight: 400; color: var(--ink-soft); align-self: center; }
 
       /* About */
       .about { padding: 88px 0; }
@@ -154,6 +160,7 @@
         .mark { order: -1; max-width: 112px; justify-self: start; }
         .app { grid-template-columns: 1fr; gap: 12px; padding-left: 20px; }
         .app .go { justify-self: start; margin-top: 8px; }
+        .app .soon { justify-self: start; }
         .about .wrap { grid-template-columns: 1fr; gap: 40px; }
       }
       @media (max-width: 520px) {
@@ -251,6 +258,30 @@
               berhenti, sambung juz yang tertinggal, dan ia tetap berfungsi tanpa internet.
             </p>
             <a class="go" href="https://jejak-quran.sahmura.my">Buka Jejak Quran</a>
+          </article>
+
+          <article class="app app--hadis">
+            <div>
+              <h3>Hadis Keluarga</h3>
+              <p class="for">Ibu bapa dan anak-anak</p>
+            </div>
+            <p class="what">
+              Baca 40 Hadis Imam an-Nawawi bersama keluarga, bergilir-gilir, lima hadis sehari. Setiap hadis
+              disertakan huraian dan soalan untuk dibincangkan. Kini digunakan secara tertutup.
+            </p>
+            <p class="soon">Belum dibuka</p>
+          </article>
+
+          <article class="app app--ulangkaji">
+            <div>
+              <h3>Ulangkaji</h3>
+              <p class="for">Murid Tahun 4 dan Tingkatan 2</p>
+            </div>
+            <p class="what">
+              Latih tubi dan kertas peperiksaan Matematik bermasa. Anak mengumpul bintang dan sijil, ibu bapa
+              melihat topik yang masih lemah. Kini digunakan secara tertutup.
+            </p>
+            <p class="soon">Belum dibuka</p>
           </article>
         </div>
       </section>
