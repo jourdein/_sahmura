@@ -10,7 +10,7 @@ Updated 2026-12-23. One line per app: live version and the top open item. Detail
 | admin-hub | v0.2.3 | None |
 | hadis | v1.2.0 | Ustaz's review of drafts 2, 14, 18 (reader is public); check install banner on a real phone |
 | ulangkaji | v0.3.0 | Check install banner on a real phone |
-| qalqalah.sahmura.win | v1.0.2 | Commit or ignore untracked agent files |
+| qalqalah.sahmura.win | v1.0.3 | Turn the guru password back on (teacher page temporarily open) |
 | sahmura.win (landing) | no version (deployed by hand 2026-12-23) | Swap "Belum dibuka" for a link when ulangkaji opens to the public |
 | audio-tts, kehadiran, quran-recitation-tracker | — | no STATUS.md yet |
 
