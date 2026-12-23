@@ -8,7 +8,7 @@ Updated 2026-12-23. One line per app: live version and the top open item. Detail
 | baca.sahmura.win | v2.5.0 | Confirm v2.4.0 access refresh live; then Meta round 2 |
 | id-hub | v0.9.0 | Check pending ToyyibPay bills; Meta Conversions API next |
 | admin-hub | v0.2.3 | None |
-| hadis | v1.1.0 | Check install banner on a real phone; public reader on main (unreleased): licence OK, needs ustaz review before release |
+| hadis | v1.2.0 | Ustaz's review of drafts 2, 14, 18 (reader is public); check install banner on a real phone |
 | ulangkaji | v0.3.0 | Check install banner on a real phone |
 | qalqalah.sahmura.win | v1.0.2 | Commit or ignore untracked agent files |
 | sahmura.win (landing) | no version (deployed by hand 2026-12-23) | Swap "Belum dibuka" for links when hadis and ulangkaji open to the public |
