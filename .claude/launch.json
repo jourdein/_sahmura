@@ -6,7 +6,7 @@
       "runtimeExecutable": "bash",
       "runtimeArgs": [
         "-c",
-        "cd quran-recitation-tracker && exec python3 -m http.server 4173 --bind 127.0.0.1"
+        "cd quran-recitation-tracker/public && exec python3 -m http.server 4173 --bind 127.0.0.1"
       ],
       "port": 4173
     },
