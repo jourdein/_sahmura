@@ -2,6 +2,15 @@
   "version": "0.0.1",
   "configurations": [
     {
+      "name": "jejak-quran-static",
+      "runtimeExecutable": "bash",
+      "runtimeArgs": [
+        "-c",
+        "cd quran-recitation-tracker && exec python3 -m http.server 4173 --bind 127.0.0.1"
+      ],
+      "port": 4173
+    },
+    {
       "name": "qalqalah-api",
       "runtimeExecutable": "bash",
       "runtimeArgs": [
