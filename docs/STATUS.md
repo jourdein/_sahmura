@@ -1,6 +1,6 @@
 # STATUS — workspace index
 
-Updated 2026-12-23. One line per app: live version and the top open item. Details live in each app's own
+Updated 2026-12-24. One line per app: live version and the top open item. Details live in each app's own
 `STATUS.md`; open only the one for the app being worked on. Keep this file an index, never a copy of app details.
 
 | App | Live | Top open item |
@@ -12,7 +12,7 @@ Updated 2026-12-23. One line per app: live version and the top open item. Detail
 | ulangkaji | v0.3.0 | Check install banner on a real phone |
 | qalqalah.sahmura.win | v1.0.3 | Turn the guru password back on (teacher page temporarily open) |
 | sahmura.win (landing) | no version (deployed by hand 2026-12-23) | Swap "Belum dibuka" for a link when ulangkaji opens to the public |
-| quran-recitation-tracker (jejak-quran) | v1.3.0 | None recorded (no STATUS.md yet) |
+| quran-recitation-tracker (jejak-quran) | v1.3.0 | Repo `.md` files are served publicly; decide whether to move the site into its own folder |
 | audio-tts, kehadiran | — | no STATUS.md yet |
 
 ## Cross-app
