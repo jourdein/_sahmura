@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1320 1320">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#111a2c"/>
+      <stop offset="1" stop-color="#1c2538"/>
+    </linearGradient>
+    <linearGradient id="d" gradientUnits="userSpaceOnUse" x1="300" y1="300" x2="1050" y2="1050">
+      <stop offset="0" stop-color="#38bdf8"/>
+      <stop offset="1" stop-color="#2563eb"/>
+    </linearGradient>
+  </defs>
+  <!-- Full-bleed square: Telegram applies its own circle crop -->
+  <rect width="1320" height="1320" fill="url(#bg)"/>
+  <g transform="translate(0 40)">
+    <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <!-- Antenna, head, ears -->
+      <path d="M660 400V270" stroke="#38bdf8" stroke-width="60"/>
+      <path d="M340 920V720C340 530 480 410 660 410S980 530 980 720V920Q980 980 920 980H400Q340 980 340 920Z" stroke="url(#d)" stroke-width="106"/>
+      <path d="M210 690V830" stroke="#38bdf8" stroke-width="70"/>
+      <path d="M1110 690V830" stroke="#2563eb" stroke-width="70"/>
+      <!-- Eyes, smile -->
+      <path d="M545 660V730M775 660V730" stroke="#fff" stroke-width="96"/>
+      <path d="M560 850Q660 900 760 850" stroke="#fff" stroke-width="48"/>
+    </g>
+    <circle cx="660" cy="225" r="62" fill="#fff"/>
+  </g>
+</svg>

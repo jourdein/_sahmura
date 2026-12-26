@@ -8,6 +8,9 @@
 !/CLOUDFLARE.md
 !/sahmura.win/
 !/docs/
+# Telegram bot icon
+!/sahmura-digital-bot.png
+!/sahmura-digital-bot.svg
 # Shared dev-server configs for the preview tools (local-only values, no real secrets)
 !/.claude/
 /.claude/*
